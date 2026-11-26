@@ -75,7 +75,58 @@ let biggestBook = books[0];
 
 // знайти книжку/ки з найбільшою кількістю жанрів
 
+let maxGenres = books[0];
 
+for (let i = 1; i < books.length; i++) {
+    if (books[i].genres.length > maxGenres.genres.length) {
+        maxGenres = books[i];
+    }
+}
+
+let booksWithMaxGenres = maxGenres.genres.length;
+
+for (let i = 0; i < books.length; i++) {
+    if (booksWithMaxGenres === books[i].genres.length) {
+        console.log(books[i]);
+    }
+}
+
+// знайти книжку/ки з найдовшою назвою
+
+let bookWithLongestTitle = books[0];
+
+for (let i = 1; i < books.length; i++) {
+    if (books[i].title.length > bookWithLongestTitle.title.length) {
+        bookWithLongestTitle = books[i];
+    }
+}
+
+console.log(bookWithLongestTitle);
+
+let maxTitleLength = bookWithLongestTitle.title.length;
+
+for (let i = 0; i < books.length; i++) {
+    if (maxTitleLength === books[i].title.length) {
+        console.log(books[i]);
+    }
+}
+
+// знайти книжку/ки, які писали 2 автори
+
+for (let i = 0; i < books.length; i++) {
+    if (books[i].authors.length === 2) {
+        console.log(books[i]);
+    }
+}
+
+
+// знайти книжку/ки, які писав 1 автор
+
+for (let i = 0; i < books.length; i++) {
+    if (books[i].authors.length === 1) {
+        console.log(books[i]);
+    }
+}
 
 
 // Draft
